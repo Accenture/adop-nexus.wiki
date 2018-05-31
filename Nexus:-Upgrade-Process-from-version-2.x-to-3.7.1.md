@@ -42,7 +42,7 @@ Steps -
 nexus3:
     container_name: nexus3
     restart: always
-    image: accenture/adop-nexus:0.2.1
+    image: accenture/adop-nexus:0.2.2
     net: ${CUSTOM_NETWORK_NAME}
     volumes:
         - nexus_data:/nexus-data
@@ -137,7 +137,7 @@ nexus:
   container_name: nexus
   restart: always
 - image: accenture/adop-nexus:0.1.4
-+ image: accenture/adop-nexus:0.2.1
++ image: accenture/adop-nexus:0.2.2
   net: ${CUSTOM_NETWORK_NAME}
   expose:
     - "8081"
